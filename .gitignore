@@ -1,0 +1,32 @@
+# Raw participant data and generated features
+data/raw/*
+!data/raw/**/README.md
+data/processed/*
+!data/processed/**/README.md
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.parquet
+# Local metadata may contain sensitive references
+metadata/metadata.csv
+metadata/splits.csv
+metadata/private/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
